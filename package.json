@@ -1,0 +1,8 @@
+{
+  "name": "askar-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:data": "node tools/build-projects.mjs"
+  }
+}

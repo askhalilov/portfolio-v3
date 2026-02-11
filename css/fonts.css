@@ -1,0 +1,18 @@
+/*
+  Custom font: Tokeely Brookings (Regular)
+  Place the file here:
+    /assets/fonts/TokeelyBrookings.woff2
+
+  Font info (as provided):
+  - Family: Tokeely Brookings
+  - Identifier: PeterWiegel: Tokeely Brookings: 2014
+  - Version: 2.001
+*/
+
+@font-face{
+  font-family: "Tokeely Brookings";
+  src: url("../assets/fonts/TokeelyBrookings.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

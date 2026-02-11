@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f7f8ff" />
+  <title>Аскар Халилов — Web Developer / Portfolio</title>
+  <meta name="description" content="Портфолио: Google Ads лендинги, сайты на заказ, скрипты/CRM, pet‑проекты." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,650;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,650;800;900&display=swap"></noscript>  <link rel="stylesheet" href="./css/fonts.css" />
+  <link rel="stylesheet" href="./css/styles.css" />
+  <!-- Tokeely Brookings is loaded locally from ./css/fonts.css (woff2). -->
+</head>
+<body>
+  <!-- Intro (Buzzworthy‑style mood: bold type + motion). -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__grid">
+      <div class="loader__word">CREATIVE</div>
+      <div class="loader__word loader__word--accent">WEB</div>
+      <div class="loader__word">DEVELOPER</div>
+    </div>
+    <div class="loader__bar" aria-hidden="true"><span class="loader__fill" id="loaderFill"></span></div>
+    <div class="loader__hint">загружаю проекты • включаю анимации</div>
+  </div>
+
+  <!-- Custom cursor -->
+  <div class="cursor" id="cursor" aria-hidden="true"><span class="cursor__label" id="cursorLabel">VIEW</span></div>
+  <div class="cursorDot" id="cursorDot" aria-hidden="true"></div>
+
+  <!-- Background layers -->
+  <div class="bg" aria-hidden="true">
+    <div class="bg__orb bg__orb--hot"></div>
+
+<div class="bg__orb bg__orb--lime"></div>
+    <div class="bg__orb bg__orb--cyan"></div>
+    <div class="bgCut" aria-hidden="true"></div>
+    <div class="bg__mesh" aria-hidden="true"></div>
+    <div class="bg__honey honey" id="honey"></div>
+    <div class="bg__noise"></div>
+  </div>
+
+  <header class="header" id="top">
+    <div class="wrap header__inner">
+      <a class="brand" href="#top" aria-label="Наверх">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__text">ASKAR<span class="brand__sep">/</span><b>KHALILOV</b></span>
+      </a>
+
+      <nav class="nav" aria-label="Навигация">
+        <a class="nav__link" href="#work">Работы</a>
+        <a class="nav__link" href="#portfolio">Портфолио</a>
+        <a class="nav__link" href="#about">Обо мне</a>
+        <a class="nav__link" href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <a class="btn btn--ghost" href="https://github.com/askhalilov" target="_blank" rel="noreferrer">GitHub</a>
+        <button class="btn btn--ghost btn--icon js-theme" id="themeToggle" type="button" aria-label="Переключить тему" title="Переключить тему" data-cursor="THEME">
+          <span class="btn__icon" aria-hidden="true">☼</span>
+        </button>
+        <button class="btn btn--primary js-email" type="button" data-email="luntickov89@gmail.com" data-cursor="MAIL">Написать</button>
+        <button class="phonePill js-phone" type="button" data-phone="+79174476510" title="Телефон" data-cursor="CALL">+7&nbsp;917&nbsp;447‑65‑10</button>
+      </div>
+
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="wrap hero__inner">
+        <div class="hero__left">
+          <div class="kicker hero__kicker">
+            <span class="kicker__dot" aria-hidden="true"></span>
+            <span>Веб‑разработчик / Frontend • Москва</span>
+          </div>
+
+          <h1 class="hero__title" data-split>
+            <span class="hero__titleLine">Халилов</span>
+            <span class="hero__titleLine hero__titleLine--accent">Аскар</span>
+          </h1>
+
+          <p class="hero__subtitle" data-reveal>
+            Живу коддингом и ищу команду, где смогу применять и расширять знания, работая над интересными продуктами.
+          </p>
+
+          <div class="hero__cta" data-reveal>
+            <a class="btn btn--primary" href="#portfolio" data-cursor="GO">Смотреть работы</a>
+            <a class="btn btn--ghost" href="#contacts" data-cursor="HI">Связаться</a>
+            <a class="btn btn--ghost" href="https://t.me/Shiiisui" target="_blank" rel="noreferrer" data-cursor="TG">Telegram</a>
+          </div>
+
+          <div class="hero__chips" data-reveal>
+            <span class="chip">HTML5/CSS3</span>
+            <span class="chip">Bootstrap • BEM</span>
+            <span class="chip">jQuery • Vue</span>
+            <span class="chip">WordPress</span>
+            <span class="chip">Laravel (pet)</span>
+          </div>
+
+          <div class="hero__scroll" aria-hidden="true">
+            <span class="hero__scrollText">SCROLL</span>
+            <span class="hero__scrollLine"></span>
+          </div>
+        </div>
+
+        <aside class="hero__right" aria-hidden="true">
+          <!-- Decorative element: right edge (no bottom plaque / no status panel) -->
+          <div class="heroOrnament" data-reveal="right">
+            <div class="heroOrnament__glow" aria-hidden="true"></div>
+            <div class="heroOrnament__dino offlineDino" aria-hidden="true">
+              <svg viewBox="0 0 64 48" role="img" aria-label="">
+                <path d="M10 30v-6h4v-4h6v-4h10v4h6v4h4v6h-4v4h-4v4h-4v-4h-6v4h-6v-4h-6v-4h-2v-4z" fill="currentColor"/>
+                <path d="M34 20h2v2h-2zM28 20h2v2h-2z" fill="#0b0c10" opacity="0.9"/>
+                <path d="M46 34h10v2H46z" fill="currentColor" opacity="0.35"/>
+                <path d="M50 32h6v2h-6z" fill="currentColor" opacity="0.25"/>
+              </svg>
+            </div>
+            <div class="heroOrnament__signal" aria-hidden="true"><span></span><span></span><span></span></div>
+          </div>
+        </aside>
+      </div>
+
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker__track">
+          <span class="ticker__item">LANDINGS • GOOGLE ADS • UI/UX • CRM • INTEGRATIONS • WORDPRESS • VUE •</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pinned horizontal scroll (signature vibe) -->
+    <section class="hscroll" id="work">
+      <div class="wrap hscroll__head" data-reveal>
+        <h2 class="h2">Работы (highlight)</h2>
+        <div class="sectionNote" data-note="interaction" data-reveal="right"><span class="sectionNote__text">Авто‑карусель работ. Клик — в нужную категорию портфолио.</span></div>
+      </div>
+
+      <div class="hscroll__stage">
+        <div class="hscroll__track" id="hTrack" aria-label="Выбранные проекты"></div>
+        <div class="hscroll__hud" aria-hidden="true">
+          <div class="hud__dot"></div>
+          <div class="hud__text">DRAG / SCROLL</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main portfolio grid -->
+    <section class="section" id="portfolio">
+      <div class="wrap">
+        <div class="section__head" data-reveal>
+          <h2 class="h2">Портфолио</h2>
+          <div class="sectionNote" data-note="search" data-reveal="right"><span class="sectionNote__text">Фильтры + поиск, модальный просмотр скринов.</span></div>
+        </div>
+
+        <div class="toolbar" data-reveal>
+          <div class="tabs" id="tabs" aria-label="Категории">
+            <button class="tab is-active" data-cat="all">Все</button>
+            <button class="tab" data-cat="ads">Google Ads</button>
+            <button class="tab" data-cat="custom">Сайты</button>
+            <button class="tab" data-cat="crm">Скрипты/CRM</button>
+            <button class="tab" data-cat="pet">Pet</button>
+          </div>
+
+          <label class="search" aria-label="Поиск">
+            <input id="search" type="search" placeholder="Поиск по названию, стеку, тегам…" />
+            <span class="search__kbd" aria-hidden="true">Ctrl / ⌘ + K</span>
+          </label>
+        </div>
+
+        <div class="grid" id="grid" aria-label="Проекты"></div>
+
+        <div class="center">
+          <button class="btn btn--ghost" id="more">Показать ещё</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    
+  <!-- Buzzworthy-inspired sections -->
+  <section class="section section--alt" id="attitude">
+    <div class="wrap">
+      <div class="section__head" data-reveal>
+        <h2 class="h2" data-split>ATTITUDE</h2>
+        <div class="sectionNote" data-note="quality" data-reveal="right"><span class="sectionNote__text">5 правил: скорость, качество, коммуникация.</span></div>
+      </div>
+
+      <div class="attitude">
+        <div class="attitude__left" aria-hidden="true">
+          <div class="attitude__word" data-split>ATTITUDE</div>
+          <div class="attitude__word attitude__word--thin" data-split>ATTITUDE</div>
+          <div class="attitude__word" data-split>ATTITUDE</div>
+        </div>
+
+        <div class="rules" data-reveal>
+          <div class="rules__item is-open">
+            <button class="rules__btn" type="button">
+              <span class="rules__n">RULE 01</span>
+              <span class="rules__t">Mobile-first, pixel‑perfect</span>
+              <span class="rules__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="rules__panel">
+              <div class="rulePanel">
+                <div class="rulePanel__text">
+                  <p>Сначала мобильная версия, потом расширение. Чистая сетка, понятная иерархия, аккуратные отступы.</p>
+                </div>
+                <div class="rulePanel__viz">
+                  
+<div class="uiStepBar" aria-hidden="true">
+  <div class="uiStepBar__rail"></div>
+  <button class="uiStepBar__step is-active" type="button" data-step="task"><span>Задача</span><i></i></button>
+  <button class="uiStepBar__step" type="button" data-step="idea"><span>Идея</span><i></i></button>
+  <button class="uiStepBar__step" type="button" data-step="design"><span>Дизайн</span><i></i></button>
+  <button class="uiStepBar__step" type="button" data-step="code"><span>Код</span><i></i></button>
+
+</div>
+<div class="uiCard uiCard--device">
+  <div class="uiCard__hdr">Responsive check</div>
+  <div class="uiCard__body">
+    <div class="miniDevice miniDevice--phone"></div>
+    <div class="miniDevice miniDevice--tablet"></div>
+    <div class="miniDevice miniDevice--desktop"></div>
+  </div>
+</div>
+
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="rules__item">
+            <button class="rules__btn" type="button">
+              <span class="rules__n">RULE 02</span>
+              <span class="rules__t">Скорость и доступность</span>
+              <span class="rules__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="rules__panel">
+              <div class="rulePanel">
+                <div class="rulePanel__text">
+                  <p>Лёгкие анимации (transform/opacity), оптимизация ассетов, семантика и базовая a11y.</p>
+                </div>
+                <div class="rulePanel__viz">
+                  
+<div class="uiCard uiCard--perf">
+  <div class="uiCard__hdr">Perf budget</div>
+  <div class="uiBars" aria-hidden="true">
+    <div class="uiBars__bar" style="--v:72%"><span>CLS</span><i></i></div>
+    <div class="uiBars__bar" style="--v:88%"><span>LCP</span><i></i></div>
+    <div class="uiBars__bar" style="--v:79%"><span>INP</span><i></i></div>
+  </div>
+  <div class="uiPills" aria-hidden="true">
+    <span class="uiPill">transform</span><span class="uiPill">lazy</span><span class="uiPill">a11y</span>
+  </div>
+</div>
+
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="rules__item">
+            <button class="rules__btn" type="button">
+              <span class="rules__n">RULE 03</span>
+              <span class="rules__t">Чистый код и поддерживаемость</span>
+              <span class="rules__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="rules__panel">
+              <div class="rulePanel">
+                <div class="rulePanel__text">
+                  <p>Структура проекта, предсказуемые компоненты, понятные названия, готовность к code‑review.</p>
+                </div>
+                <div class="rulePanel__viz">
+                  
+<div class="uiCard uiCard--code">
+  <div class="uiCard__hdr">clean commits</div>
+  <pre class="uiCode" aria-hidden="true"><code>feat(ui): split sections
+fix(anim): reduce layout thrash
+chore: assets optimize</code></pre>
+  <div class="uiCode__cursor" aria-hidden="true"></div>
+</div>
+<img class="ui3d" src="assets/3d/dino.png" alt="" loading="lazy" decoding="async">
+
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="rules__item">
+            <button class="rules__btn" type="button">
+              <span class="rules__n">RULE 04</span>
+              <span class="rules__t">Метрики, тесты, рост</span>
+              <span class="rules__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="rules__panel">
+              <div class="rulePanel">
+                <div class="rulePanel__text">
+                  <p>Понимаю связку трафик → конверсия → CRM/аналитика. Умею внедрять измерение и улучшать результаты.</p>
+                </div>
+                <div class="rulePanel__viz">
+                  
+<div class="uiCard uiCard--chart">
+  <div class="uiCard__hdr">growth</div>
+  <svg class="uiSpark" viewBox="0 0 220 80" aria-hidden="true" preserveAspectRatio="none">
+    <path class="uiSpark__grid" d="M0 20H220 M0 40H220 M0 60H220" />
+    <path class="uiSpark__line" d="M5 70 L45 68 L70 55 L95 60 L120 38 L145 42 L170 22 L205 18" />
+    <circle class="uiSpark__dot" cx="205" cy="18" r="4"/>
+  </svg>
+  <div class="uiBadge" aria-hidden="true">+ конверсия</div>
+</div>
+
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="rules__item">
+            <button class="rules__btn" type="button">
+              <span class="rules__n">RULE 05</span>
+              <span class="rules__t">Коммуникация и сроки</span>
+              <span class="rules__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="rules__panel">
+              <div class="rulePanel">
+                <div class="rulePanel__text">
+                  <p>Задаю вопросы, фиксирую договорённости, довожу задачи до конца — с максимальной ответственностью.</p>
+                </div>
+                <div class="rulePanel__viz">
+                  
+<div class="uiCard uiCard--chat">
+  <div class="uiCard__hdr">sync</div>
+  <div class="uiChat" aria-hidden="true">
+    <div class="uiChat__msg uiChat__msg--a">Сроки?</div>
+    <div class="uiChat__msg uiChat__msg--b">Оценка + план сегодня.</div>
+    <div class="uiChat__msg uiChat__msg--a">Ок ✅</div>
+  </div>
+  <div class="uiStatus" aria-hidden="true"><span></span>online</div>
+</div>
+
+
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+  <section class="section" id="process">
+    <div class="wrap">
+      <div class="section__head" data-reveal>
+        <h2 class="h2" data-split>PROCESS</h2>
+        <div class="sectionNote" data-note="steps" data-reveal="right"><span class="sectionNote__text">3 шага: бриф → идея → релиз.</span></div>
+      </div>
+
+      <div class="procGrid" data-reveal>
+        <article class="procCard" data-proc="01">
+          <div class="procCard__num">[01.]</div>
+          <h3 class="procCard__title">Обсуждаем<br>вашу задачу<span class="procCard__underline" aria-hidden="true"></span></h3>
+          <div class="procCard__orb" aria-hidden="true">
+            <img class="procCard__obj" src="assets/icons/development-plan.png" alt="" loading="lazy" decoding="async">
+          </div>
+          <p class="procCard__text">Разбираем цель, аудиторию и ограничения. Фиксируем объём, сроки и критерии качества.</p>
+        </article>
+
+        <article class="procCard procCard--lav" data-proc="02">
+          <div class="procCard__num">[02.]</div>
+          <h3 class="procCard__title">Превращаем<br>её в идею<span class="procCard__underline" aria-hidden="true"></span></h3>
+          <div class="procCard__orb" aria-hidden="true">
+            <img class="procCard__obj" src="assets/icons/web.png" alt="" loading="lazy" decoding="async">
+          </div>
+          <p class="procCard__text">Структура, прототип, сценарии. Находим простое решение сложной задачи и согласуем логику.</p>
+        </article>
+
+        <article class="procCard procCard--ice" data-proc="03">
+          <div class="procCard__num">[03.]</div>
+          <h3 class="procCard__title">Создаём<br>продукт<span class="procCard__titleDot">.</span><span class="procCard__underline" aria-hidden="true"></span></h3>
+          <div class="procCard__orb" aria-hidden="true">
+            <img class="procCard__obj" src="assets/icons/programming.png" alt="" loading="lazy" decoding="async">
+          </div>
+          <p class="procCard__text">Дизайн → код → тесты. Собираем UI, подключаем аналитику и доводим до стабильного релиза.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="partners">
+    <div class="wrap">
+      <div class="section__head" data-reveal>
+        <h2 class="h2" data-split>PARTNERSHIP</h2>
+        <div class="sectionNote" data-note="team"><span class="sectionNote__text">Интеграции, поддержка, командная работа.</span></div>
+      </div>
+
+      <div class="logoGrid" data-reveal>
+        <div class="logo">Gorgona Media</div>
+        <div class="logo">ПерспективаТЦ</div>
+        <div class="logo">Google Ads</div>
+        <div class="logo">Bitrix</div>
+        <div class="logo">WordPress</div>
+        <div class="logo">Vue</div>
+        <div class="logo">CRM / Integrations</div>
+        <div class="logo">NDA проекты</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="impact">
+    <div class="wrap">
+      <div class="section__head impactHead" data-reveal>
+        <h2 class="h2" data-split>IMPACT</h2>
+        <div class="sectionNote" data-note="metric"><span class="sectionNote__text">Цифры про масштаб и скорость.</span></div>
+      </div>
+
+      <div class="impactGrid" data-reveal>
+        <div class="impactCard">
+          <div class="impactCard__n" data-count="100">0</div>
+          <div class="impactCard__t">работ (лендинги/сайты)</div>
+        </div>
+        <div class="impactCard">
+          <div class="impactCard__n" data-count="4">0</div>
+          <div class="impactCard__t">категории проектов</div>
+        </div>
+        <div class="impactCard">
+          <div class="impactCard__n" data-count="12">0</div>
+          <div class="impactCard__t">видимых карточек в сетке</div>
+        </div>
+        <div class="impactCard">
+          <div class="impactCard__n" data-count="24">0</div>
+          <div class="impactCard__t">часа на быстрый фидбек</div>
+        </div>
+      </div>
+
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker__track">
+          <span class="ticker__item">PERFORMANCE • UI/UX • CLEAN CODE • A/B • CRM • INTEGRATIONS •</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--read" id="certs">
+    <div class="wrap">
+      <div class="section__head" data-reveal>
+        <h2 class="h2" data-split>CERTIFICATES</h2>
+        <div class="sectionNote" data-note="proof"><span class="sectionNote__text">Обучение и экзамен — подтверждено практикой.</span></div>
+      </div>
+
+      <div class="awards" data-reveal>
+        <div class="awardCard">
+          <div class="awardCard__k">Демоэкзамен</div>
+          <div class="awardCard__t">успешно сдан</div>
+          <div class="awardCard__d">Практические навыки подтверждены</div>
+        </div>
+        <div class="awardCard">
+          <div class="awardCard__k">Курсы</div>
+          <div class="awardCard__t">10+ дипломов</div>
+          <div class="awardCard__d">Гос. образца и профильные программы</div>
+        </div>
+        <div class="awardCard">
+          <div class="awardCard__k">Колледж</div>
+          <div class="awardCard__t">веб‑разработка</div>
+          <div class="awardCard__d">МГК ИТ (выпускной курс)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<section class="section section--alt section--read" id="about">
+      <div class="wrap">
+        <div class="section__head" data-reveal>
+          <h2 class="h2">Обо мне</h2>
+          <div class="sectionNote" data-note="summary"><span class="sectionNote__text">Коротко: навыки, опыт, soft‑skills.</span></div>
+        </div>
+
+        <div class="about">
+          <article class="panel" data-reveal>
+            <h3 class="h3">Технические навыки</h3>
+            <ul class="list">
+              <li><b>HTML5/CSS3</b>: быстрая, кроссбраузерная, адаптивная вёрстка (без обязательной зависимости от UI‑фреймворков).</li>
+              <li><b>Figma</b>: работа с макетами и перенос дизайна в код.</li>
+              <li><b>Bootstrap / BEM</b>: системная адаптивная верстка.</li>
+              <li><b>JavaScript</b>: jQuery (legacy) + Vue.js для ускорения разработки и удобной структуры UI.</li>
+              <li><b>CMS</b>: WordPress для коммерческих сайтов и блогов.</li>
+              <li><b>Backend‑база</b>: pet‑проект на Laravel — понимание взаимодействия с backend‑командой.</li>
+            </ul>
+          </article>
+
+          <article class="panel" data-reveal>
+            <h3 class="h3">Опыт и кейсы</h3>
+            <ul class="list">
+              <li><b>Gorgona Media</b>: разработка лендингов под Google Ads, поддержка серверов, внедрение CRM для метрик, анализ доменов/ошибок, внутренние приложения для автоматизации.</li>
+              <li><b>ООО «ПерспективаТЦ»</b>: полноценная разработка инфо‑сайта с заявкой, формы/графика, интеграции с Bitrix, дальнейшее обновление и техобслуживание.</li>
+              <li><b>Обучение</b>: заканчиваю Московский государственный колледж информационных технологий (веб‑разработка), успешно сдал демоэкзамен, есть дипломы/курсы.</li>
+            </ul>
+          </article>
+
+          <article class="panel" data-reveal>
+            <h3 class="h3">Soft skills</h3>
+            <ul class="list">
+              <li>Люблю учиться, быстро осваиваю новые подходы и фреймворки.</li>
+              <li>Внимателен к деталям: чистый код, оптимизация, удобство поддержки.</li>
+              <li>Понимаю код‑ревью, спокойно отношусь к критике, умею аргументировать решения.</li>
+              <li>Коммуникабельный: задаю вопросы и довожу задачи до результата в срок.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacts -->
+    <section class="section" id="contacts">
+      <div class="wrap">
+        <div class="cta" data-reveal>
+          <h2 class="cta__title" data-split>Давайте обсудим проект</h2>
+          <p class="muted">Откликнусь быстро. Можно писать в Telegram или на почту.</p>
+
+          <div class="cta__badges" data-reveal="up" data-reveal-fx="fade">
+            <span class="ctaBadge">15‑мин созвон</span>
+            <span class="ctaBadge">оценка сроков за 24ч</span>
+            <span class="ctaBadge">perf‑first</span>
+          </div>
+
+          <div class="cta__actions">
+            <button class="btn btn--primary js-email" type="button" data-email="luntickov89@gmail.com" data-cursor="MAIL">Email</button>
+            <a class="btn btn--ghost" href="https://t.me/Shiiisui" target="_blank" rel="noreferrer" data-cursor="TG">Telegram</a>
+            <a class="btn btn--ghost" href="https://github.com/askhalilov" target="_blank" rel="noreferrer" data-cursor="CODE">GitHub</a>
+            <button class="phonePill phonePill--big js-phone" type="button" data-phone="+79174476510" title="Телефон" data-cursor="CALL">+7&nbsp;917&nbsp;447‑65‑10</button>
+          </div>
+
+          <div class="footer">
+            <span>© <span id="year"></span> Askar Khalilov</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal viewer -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__backdrop" id="modalBackdrop" aria-hidden="true"></div>
+    <div class="modal__panel" role="dialog" aria-modal="true" aria-label="Просмотр проекта">
+      <button class="modal__close" id="modalClose" aria-label="Закрыть">✕</button>
+
+      <div class="modal__media">
+        <button class="navBtn" id="prev" aria-label="Предыдущий скрин">‹</button>
+        <img id="modalImg" alt="" />
+        <button class="navBtn" id="next" aria-label="Следующий скрин">›</button>
+      </div>
+
+      <div class="modal__content">
+        <div class="modal__kicker" id="modalCat"></div>
+        <div class="modal__title" id="modalTitle"></div>
+        <p class="modal__desc" id="modalDesc"></p>
+
+        <div class="modal__links" id="modalLinks"></div>
+        <div class="tags" id="modalTags"></div>
+
+        <div class="thumbs" id="thumbs"></div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Toast -->
+  <div class="toast" id="toast" aria-live="polite" aria-atomic="true" aria-hidden="true"></div>
+
+  <!-- Email chooser (works for different mail services) -->
+  <div class="sheet" id="emailSheet" aria-hidden="true">
+    <div class="sheet__backdrop" data-sheet-close aria-hidden="true"></div>
+    <div class="sheet__panel" role="dialog" aria-modal="true" aria-label="Выбор почтового сервиса">
+      <div class="sheet__head">
+        <div>
+          <div class="sheet__title">Написать на почту</div>
+          <div class="sheet__email" id="sheetEmail">luntickov89@gmail.com</div>
+        </div>
+        <button class="sheet__close" type="button" data-sheet-close aria-label="Закрыть">✕</button>
+      </div>
+
+      <div class="sheet__grid">
+        <a class="sheetBtn" id="sheetMailto" href="#" rel="noreferrer">
+          <span class="sheetBtn__t">Открыть в приложении</span>
+          <span class="sheetBtn__d">mailto (если настроено)</span>
+        </a>
+        <a class="sheetBtn" id="sheetGmail" href="#" target="_blank" rel="noreferrer">
+          <span class="sheetBtn__t">Gmail</span>
+          <span class="sheetBtn__d">web</span>
+        </a>
+        <a class="sheetBtn" id="sheetOutlook" href="#" target="_blank" rel="noreferrer">
+          <span class="sheetBtn__t">Outlook</span>
+          <span class="sheetBtn__d">web</span>
+        </a>
+        <a class="sheetBtn" id="sheetMailru" href="#" target="_blank" rel="noreferrer">
+          <span class="sheetBtn__t">Mail.ru</span>
+          <span class="sheetBtn__d">web</span>
+        </a>
+      </div>
+
+      <div class="sheet__actions">
+        <button class="btn btn--primary" type="button" id="sheetCopy">Скопировать email</button>
+        <button class="btn btn--ghost" type="button" data-sheet-close>Закрыть</button>
+      </div>
+
+      <div class="sheet__note muted">Подсказка: если почтовое приложение не настроено — выбери любой web‑сервис или просто скопируй адрес.</div>
+    </div>
+  </div>
+  <!-- Data + libs -->
+  <script src="./data/projects.js" defer></script>
+  <!-- app.js loads motion libraries (GSAP/ScrollTrigger/Lenis) lazily after first paint -->
+  <script src="./js/app.js" defer></script>
+</body>
+</html>
